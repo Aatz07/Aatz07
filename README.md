@@ -161,14 +161,6 @@ timeline
   <img src="https://streak-stats.demolab.com?user=Aatz07&theme=tokyonight&hide_border=true&ring=e63946&fire=e63946&currStreakLabel=e63946" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aatz07&bg_color=0d1117&color=ffffff&line=e63946&point=ffffff&area=true&area_color=e63946&hide_border=true&custom_title=Contribution%20Activity" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aatz07&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
-
 <!-- Contribution snake: needs the GitHub Action in .github/workflows/snake.yml -->
 <p align="center">
   <picture>
